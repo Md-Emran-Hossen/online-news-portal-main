@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAhr52R1bFDVq5cq5IQ8ZVmyXG7hr7PuBA",
-  authDomain: "bootcamp-the-breaking-news.firebaseapp.com",
-  projectId: "bootcamp-the-breaking-news",
-  storageBucket: "bootcamp-the-breaking-news.appspot.com",
-  messagingSenderId: "891511000996",
-  appId: "1:891511000996:web:ae617d6c62024fd5d5bb31",
+  apiKey: "AIzaSyAyLCa4pHvzgZzmSfbXkSRZWdTw0VmrmYw",
+  authDomain: "online-news-portal-main.firebaseapp.com",
+  projectId: "online-news-portal-main",
+  storageBucket: "online-news-portal-main.firebasestorage.app",
+  messagingSenderId: "291504189572",
+  appId: "1:291504189572:web:d801ccc10aa1cf1a12d2d1"
 };
 
 // Initialize Firebase
