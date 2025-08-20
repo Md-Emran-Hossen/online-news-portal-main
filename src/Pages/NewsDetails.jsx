@@ -7,8 +7,8 @@ import RightSideNav from "./Shared/RightSideNav/RightSideNav";
 const NewsDetails = () => {
   const newsDetails = useLoaderData();
   const { id } = useParams();
-  console.log(id);
-  console.log(newsDetails);
+  console.log("NEWS ID:= ",id);
+  console.log("NEWS DETAILS:= ",newsDetails);
 
   const { title, image_url, rating, details, category_id } = newsDetails;
   return (
@@ -30,7 +30,7 @@ const NewsDetails = () => {
               <div className="mt-2">
                 <img className="w-full" src={image_url} alt="News Image" />
               </div>
-              <p className="text-white text-justify py-5 text-base leading-8">
+              <p className="text-black text-justify py-5 text-base leading-8">
                 {details}
               </p>
               <div className="py-5 text-sm font-regular text-white flex justify-between">

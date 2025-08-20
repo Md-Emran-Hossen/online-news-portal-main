@@ -6,7 +6,7 @@ const LeftSidebar = () => {
 
   useEffect(() => {
     fetch(
-      `https://bootcamp-the-breaking-news-server-a0ryls1kt-raj073s-projects.vercel.app/categories`
+      `http://localhost:5000/categories`
     )
       .then((res) => res.json())
       .then((data) => setCategories(data));
