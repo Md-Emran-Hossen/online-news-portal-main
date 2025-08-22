@@ -6,7 +6,7 @@ const LeftSidebar = () => {
 
   useEffect(() => {
     fetch(
-      `http://localhost:5000/categories`
+      `https://online-news-portal-server.vercel.app/categories`
     )
       .then((res) => res.json())
       .then((data) => setCategories(data));

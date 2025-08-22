@@ -19,14 +19,14 @@ const routes = createBrowserRouter([
         path: "/",
         element: <Home></Home>,
         loader: () =>
-          fetch(`http://localhost:5000/news`),
+          fetch(`https://online-news-portal-server.vercel.app/news`),
       },
       {
         path: "/category/:id",
         element: <CategoryBasedNews></CategoryBasedNews>,
         loader: ({ params }) =>
           fetch(
-            `http://localhost:5000/category/${params.id}`
+            `https://online-news-portal-server.vercel.app/category/${params.id}`
           ),
       },
       {
@@ -38,7 +38,7 @@ const routes = createBrowserRouter([
         ),
         loader: ({ params }) =>
           fetch(
-            `http://localhost:5000/news/${params.id}`
+            `https://online-news-portal-server.vercel.app/news/${params.id}`
           ),
       },
       {
