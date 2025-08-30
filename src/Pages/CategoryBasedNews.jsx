@@ -8,7 +8,7 @@ import NewsCard from "./NewsCard";
 
 const CategoryBasedNews = () => {
   const categoryBasedNews = useLoaderData();
-  console.log("CATEGORY BASED NEWS",categoryBasedNews);
+  //console.log("CATEGORY BASED NEWS",categoryBasedNews.category_id);
   return (
     <div>
       <Header></Header>
